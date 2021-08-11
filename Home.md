@@ -4,6 +4,9 @@ Welcome to the R-data-analysis-learning-notes wiki!
 Keyboard shortcuts:
 Piping:  %>% in RStudio:  ctrl + shift + m
 
+R Markdown: new chunk: Ctrl + Alt + I
+
+
 To check a table before doing analysis:
 
 colnames() #List of column names

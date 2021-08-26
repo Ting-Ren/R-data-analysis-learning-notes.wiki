@@ -20,3 +20,8 @@ head() #See the first 6 rows of data frame. Also tail(qs_raw)?
 str() #See list of columns and data types (numeric, character, etc)
 
 summary() #Statistical summary of data. Mainly for numerics
+
+
+cheatsheets:
+
+https://www.rstudio.com/resources/cheatsheets/
